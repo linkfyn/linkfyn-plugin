@@ -1,11 +1,15 @@
 {
   "name": "linkfyn",
-  "owner": { "name": "Linkfyn", "email": "hi@linkfyn.co" },
+  "owner": {
+    "name": "Linkfyn",
+    "email": "hi@linkfyn.co"
+  },
   "plugins": [
     {
       "name": "linkfyn",
       "source": "./linkfyn",
       "description": "Make and run a Linkfyn page from chat: a link in bio that takes orders and appointments."
     }
-  ]
+  ],
+  "description": "Linkfyn for Claude: make and run a link-in-bio page that takes orders and appointments into WhatsApp or another chat app."
 }

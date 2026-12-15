@@ -29,7 +29,7 @@ It can make a shop, edit its page and forms, add photos, publish, and set up app
 
 ## Install
 
-- **Claude Code**: `/plugin marketplace add linkfyn/linkfyn-plugin`, then `/plugin install linkfyn`.
+- **Claude Code**: `/plugin install linkfyn --marketplace linkfyn/linkfyn-plugin` (or `/plugin marketplace add linkfyn/linkfyn-plugin`, then `/plugin install linkfyn`).
 - **Claude**: find Linkfyn in the Connectors Directory.
 - **ChatGPT and Codex**: find Linkfyn in the app or plugin directory.
 
